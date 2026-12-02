@@ -13,7 +13,7 @@ tree.stage.header
 tree.stage.header.title
     = new Element('h1').cssq('title')
 
-tree.stage.breadcrumbs = new Element('section').cssq("breadcrumbs component size-[slim] flex row").c('path > to > article')
+tree.stage.breadcrumbs = new Element('section').cssq("breadcrumbs component  flex row").c('path › to › article')
 
 tree.stage.footer = new Element('footer').css_list(`sub-ui-component-section`).c(`(C) Citations, References, Etc.`);
 
@@ -36,10 +36,10 @@ Object.assign(tree.stage.header, {
 tree.stage.chain([
     tree.stage.breadcrumbs,
     tree.stage.header.chain([
-        tree.stage.header.title,
-        tree.stage.header.properties,
         tree.stage.header.thumbnail,
         tree.stage.header.background,
+        tree.stage.header.title,
+        tree.stage.header.properties,
         
     ]),
     tree.stage.content,

@@ -11,8 +11,12 @@ import { tree } from "../../tree.js"
 /**
  * 1-depth
  */
-tree.header.left = new Button().css_list('left').c('+').evtclick(() => tree.panels.left.csstoggle('collapsed')),
-tree.header.right = new Button().css_list('right').c('+').evtclick(() => tree.panels.right.csstoggle('collapsed')),
+tree.header.left = new Button().css_list('left')
+    .insert(new Element('i').css_list('material-symbols-outlined').c('split_scene_right'))
+    .evtclick(() => tree.panels.left.csstoggle('collapsed')),
+tree.header.right = new Button().css_list('right')
+    .insert(new Element('i').css_list('material-symbols-outlined').c('split_scene_left'))
+    .evtclick(() => tree.panels.right.csstoggle('collapsed')),
 tree.header.title = new Element('section').css_list('title-container', 'flex', 'row', 'gap-[5px]');
 
 /**

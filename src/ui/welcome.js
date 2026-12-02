@@ -6,7 +6,7 @@ import { Button } from "../../lib/com.webtools3/main.js";
 const container = new Element('div')
     .css_list('modal', 'container', 'greeting', 'hello', 'onboarding')
     .chain([
-        new Button().c('-').css_list('exit', 'close', 'mod-action').evtclick(function_modal_close),
+        new Button().insert(new Element('i').css_list('material-symbols-outlined').c('close')).css_list('exit', 'close', 'mod-action').evtclick(function_modal_close),
         new Element('div').css_list('modal', 'header').chain([
             new Image({ src: 'https://images.pexels.com/photos/33441869/pexels-photo-33441869.jpeg?w=900' })
         ]),

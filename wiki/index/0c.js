@@ -39,6 +39,7 @@ new id()
 new id().properties({
     title: 'overclock',
     version: '0.1.0',
+    topic: 'cyberoptics'
 }).body(
     new Cell(`The concept of "Overclock" is related to `).inlink({ href: '#/errata', text: 'Errata' }).c(' in ').inlink({ href: '#/cyberoptics', text: 'Cyberoptics.' }),
     new Cell(`Specifically, Overclock refers to `).insert(new Element('b').c('Chronic over-exertion of the Cognitive Faculties (and Physiology), without sufficient Recovery.'))
@@ -105,6 +106,14 @@ new id().properties({
 
 new id()
     .properties({
+        title: 'classical-problems-in-eventuality',
+        version: '0.1.0',
+    }).body(
+        `Causality & Co-relation, a common problem in Science Research. Distinguishing between 'b' after 'a'...`
+    ).write()
+
+new id()
+    .properties({
         categories: ['theology', 'science', 'philosophy'],
         type: 'topic',
         class: 'field',
@@ -114,7 +123,9 @@ new id()
     })
     .title('somachronometry')
     .body(
-        new Header(1).c('How does time affect the Human Being?'),
+        new Header(2).c(`Reated fields`),
+        new Cell(`Somachronometry is part of a larger Field Study, `).inlink({ href: '#/metronometry', text: 'Othometronometry/Metronometry,' }).c(' The study of proper measurement.'),
+        new Header(2).c('How does time affect the Human Being?'),
         new Cell('After a catastrophic Nervous Breakdown (citation-needed), I recognized a terrifying dependency of our Biology: We cannot control Time, an external force. And yet, without Time, there is no control. No order. So then the problem becomes one of Balance. Of the need for order, without the ability to control. If we cannot change the External, at the very most, we may shape or influence it\'s form, but the internal influence... the internal clock. That is the machinery we are focused on in this field: Synchronizing Biological timekeeping, Sanity and External Global Awareness.'),
         new Cell().chain([
             new Element('h2').c('Theory on how we define and know what is Real (Somewhat Pragmatist view... not quite Materialist...)'),
@@ -170,6 +181,14 @@ new id().properties({
 ).write()
 
 new id().properties({
+    title: 'conveyance',
+    topic: 'cyberoptics'
+}).body(
+    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata (sensory processing, structural information, autonomous action) `),
+    new Cell(`The ability to walk through a complex system, or a complex-dynamic-system, is one half of Conveyance.`),
+    new Cell(`Conveyance may contribute to structural incompleteness; that is, a structure may be organized, a system may be functioning, ... but a map does not afford the domain of direction, navigation and orientation.`),
+).write()
+new id().properties({
     title: 'cyberneering',
     image: 'https://images.pexels.com/photos/12514724/pexels-photo-12514724.jpeg?w=900',
     version: '0.1.0',
@@ -182,7 +201,15 @@ new id().properties({
 new id().title('theology').properties({
     type: 'topic'
 }).body(
-    new Cell('The argument "Religion is just a method to brainwaish and control the masses" is defensible only insofar as a superficial aid. It is an intellectual error to merely stop at avoidance of deeper analysis. It lacks the depth atleast as equivalent as the subject matter itself.')
+    new Cell(`Theology is the study of...`),
+    new Cell('The argument "Religion is just a method to brainwaish and control the masses" is defensible only insofar as a superficial aid. It is an intellectual error to merely stop at avoidance of deeper analysis. It lacks the depth atleast as equivalent as the subject matter itself.'),
+    new Cell(`As Theologians (or those who pursue truth, good, proper-ness and ethics) one of the biggest problems that we face is physiology; the body and it's wants and needs.`),
+
+    new Cell(`often, powerful physical experiences can transcend our very beliefs. powerful emotions can exhibit somewhat of a probe in the "existential fourth-wall."`),
+
+    new Cell(`and more often than not, if we are serious about pursuing the proper way of comporting as a Human being, we must balance the blades edge; skeptics of our own beliefs, open to change, yet resistant to collapse.`),
+
+    new Cell(`However, what may happen, when we believe all there is, is the Physiology?`)
 ).write();
 new id()
     .title('channels')

@@ -1,0 +1,1 @@
+memory and abstraction may be inter-linked.
