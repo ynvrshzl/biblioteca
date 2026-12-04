@@ -1,0 +1,3 @@
+Field, by laying foundational concepts and building structures of grammatical-like power, which the field then may use to build further abstractions. However, this poses a risk: the field may recursively analyze it's own abstractions. To avoid this, the Field must remain an open system; solving real-world problems by abstracting concepts, defining objects, and working through real-world problems, as the primary Litmus Test of Legitimacy.
+
+There is no other method through which we may examine the field.
