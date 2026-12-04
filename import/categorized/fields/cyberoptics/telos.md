@@ -1,0 +1,4 @@
+In Cyberoptics, Telos is Fundamentally intangible; non-actionable as a State of Direction.
+Telos as a Destination, is more of a Local-telos; a Checkpoint or "Saved-state" in a Systemata.
+
+Unless it is constrainted as form; Orthogonal to the way we Process and Filter the world through Frameworks. Constraint itself however, much like Frameworks and Filtering methods, cannot be arbitrary; as in "Merely arranging and configuring parts without a Cohesive Objective." The reason this either does not work, or collapses in the long-term, is becuase an Objective is the only known method for warding Entropy in a System/

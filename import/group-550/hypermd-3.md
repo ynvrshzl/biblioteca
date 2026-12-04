@@ -30,6 +30,6 @@
 
 ?3 The importance of engaging oneself in meaningful worthwhile occupation. In-fact, it is the very motivation of the Youniversity. The thought process is: 
 
-?4: Gap theory: there is a reason why small incremental improvement is the only sustainable known trajectory; it compounds into exponential growth
+?4: gap theory (exported)
 
 ?5: So much of a system exists to protect it from error or recover from damage, or even simply to sustain itself from dying or crashing. Improvement must be a tiny margin of an overall system

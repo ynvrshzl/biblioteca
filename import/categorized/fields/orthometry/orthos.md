@@ -1,0 +1,3 @@
+This field may be the canonical beginning of our Field work in the Observatory. The Central Axiom is essentially irreducible as an Observation of the Cosmos; "There is an intelligible order. A Design or Structure to all things appearing as sustainable across Time."
+
+From this Central Axiom, two further Axioms Diverge, forming much of the Basis of our Field work: "The intelligible order is a Telos, or perhaps the Fundamental Telos of a Transcendent Logic, Mind or Good." Secondly, "Time is the arbiter of all things. The necessary constraint."

@@ -1,0 +1,1 @@
+Gap theory: there is a reason why small incremental improvement is the only sustainable known trajectory; it compounds into exponential growth. If we experience more than we can coherently thread, then the distance between 'a' and 'b' explodes in unmapped territory. The proper form is the balanaced.

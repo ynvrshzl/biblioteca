@@ -1,0 +1,1 @@
+Human Attention is "Monoscopic" as studied in Cyberoptics. This is one of the Foundational and Earliest discoveries in the History of Cyberoptics.

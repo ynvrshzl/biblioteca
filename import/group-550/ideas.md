@@ -1,0 +1,1 @@
+What is the value of an idea? What is the function of an idea? How much of an idea can be mapped begfore we reach an Epistemic limit?
