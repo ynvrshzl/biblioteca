@@ -179,12 +179,18 @@ new id().properties({
 }).body(
     new Cell(`The Youniversity is a...`)
 ).write()
+new id().properties({
+    title: 'cyberoptic-relata',
+    topic: 'cyberoptics'
+}).body(
+    `Sensory Processing, Structural Information, Anatomical Response.`
+).write()
 
 new id().properties({
     title: 'conveyance',
     topic: 'cyberoptics'
 }).body(
-    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata (sensory processing, structural information, autonomous action) `),
+    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata `).inlink({href: '#/cyberoptic-relata', text: '[ref]'}),
     new Cell(`The ability to walk through a complex system, or a complex-dynamic-system, is one half of Conveyance.`),
     new Cell(`Conveyance may contribute to structural incompleteness; that is, a structure may be organized, a system may be functioning, ... but a map does not afford the domain of direction, navigation and orientation.`),
 ).write()

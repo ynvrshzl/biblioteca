@@ -1,0 +1,3 @@
+Vyra does not attain "enlightenment" but she does allow all of the Trauma to burn away... in her consciousness, its' quite graphic (because it's how we experience this ego-death or rebirth-post-trauma) as if it were physical.
+
+She closes her eyes, and when she finally let's go, she no longer hides the truth... how she really feels (edit: of course, we have to be careful with several intersections of mis-interpretation; over-glamorizing trauma, enabling toxic coping strategies, enabling irresponsible depression etc.)

@@ -1,0 +1,3 @@
+As far as I can see, the most existentially, phenomenologically, humane significance of technology is as a window to other sides of life. Not merely the transmission of information; but games, videos, music, literature, all of Humankind's history... and the question is then not of distribution but of orientation; how does one educate themselves properly given no-instructions-included?
+
+Information can save your life; one must not be foolish to wait for...

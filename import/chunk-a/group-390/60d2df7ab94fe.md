@@ -1,0 +1,1 @@
+We are capable of worsening or even creating our own suffering.

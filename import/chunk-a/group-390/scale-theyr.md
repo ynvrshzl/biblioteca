@@ -1,0 +1,1 @@
+nihilism is a problem of cosmic insignificance, but analytics is also a micro-scale problem; in the opposite direction. this is why scale is integral to keep sane at human level

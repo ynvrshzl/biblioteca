@@ -1,0 +1,1 @@
+"if you could know, that even in those painful moments wher eyou feel like youve lost grip with reality... that somethin goodd would come out of it..."

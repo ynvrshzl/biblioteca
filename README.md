@@ -1,5 +1,4 @@
-$$\sum$$
+<p align=center>"Bibliotheca"</p>
+<p align=center><sup>"Bibliotheca" project, authored by "Hazl, Lzah."</sup></p>
 
-"Bibliotheca" project, authored by "Hazl, Lzah."
-
-Read [Architecture](docs/architecture.md) to understand the Systems Overview.
+<p align=center><sup>More context coming soon...</sup></p>

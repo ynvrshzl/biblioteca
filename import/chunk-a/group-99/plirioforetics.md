@@ -1,0 +1,1 @@
+If information is fundamentally intangible yet material... then it is structural communication about the world, objects, people. Information requires form and processing, then the structural relationships between the world outside, and the processing inside

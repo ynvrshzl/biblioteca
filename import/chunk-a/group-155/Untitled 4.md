@@ -1,0 +1,3 @@
+properties of the abstract game, as applied to general learning & human functioning.
+
+after working on theories of learning and collectathons...

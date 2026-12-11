@@ -1,0 +1,1 @@
+Lets examine something interesting: has the quality of Ideas decreased?
