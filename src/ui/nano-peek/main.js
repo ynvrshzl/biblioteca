@@ -25,8 +25,7 @@ window.addEventListener('pointerover', function (e) {
          */
         const a = e.target;
         const href = a.href;
-        const id = String(href.split("#/").slice(1));
-        console.log(id);
+        const id = href.split("path=").slice(1).toString();
 
         /**
          * querying database to find matching entry reference so we can work with it's data programmatically

@@ -1,0 +1,1 @@
+To know truth, the reality of a pathological family, the improper technique... is to be aeawre of the underlying complexity of life, and the iniquity of one's form... yet through pateience, one can develop enough fortitude to trascend the once limited state.

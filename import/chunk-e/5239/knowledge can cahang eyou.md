@@ -1,0 +1,1 @@
+ once you're aware that there is a correct way to do things... and you're most likely doing it wrong... I don't think I'm the same person after knowing that... so knowledge can definitely change you... even more profoundly than jus the way you see the world.

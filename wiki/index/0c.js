@@ -33,7 +33,7 @@ new id()
 new id()
     .title('gyrocentric-equillibrira')
     .body(
-        new Cell('Gyrocentric Equillibria is a core concept in ').inlink({ href: '#/cyberoptics', text: 'Cyberoptics.' })
+        new Cell('Gyrocentric Equillibria is a core concept in ').inlink({ href: '#/?env=file&path=cyberoptics', text: 'Cyberoptics.' })
     ).write();
 
 new id().properties({
@@ -41,7 +41,7 @@ new id().properties({
     version: '0.1.0',
     topic: 'cyberoptics'
 }).body(
-    new Cell(`The concept of "Overclock" is related to `).inlink({ href: '#/errata', text: 'Errata' }).c(' in ').inlink({ href: '#/cyberoptics', text: 'Cyberoptics.' }),
+    new Cell(`The concept of "Overclock" is related to `).inlink({ href: '#/?env=file&path=errata', text: 'Errata' }).c(' in ').inlink({ href: '#/?env=file&path=cyberoptics', text: 'Cyberoptics.' }),
     new Cell(`Specifically, Overclock refers to `).insert(new Element('b').c('Chronic over-exertion of the Cognitive Faculties (and Physiology), without sufficient Recovery.'))
 ).write()
 new id().properties({
@@ -76,7 +76,7 @@ new id()
         new Header(2).c(`Communication as an Invariant of Systems.`),
         new Cell(`The Central Thesis of our Work in Cyberneering`),
         new Cell(`Ultimately the art of writing, thinking and structuring information; is the art of Communication, and Communication is the Backbone of Systems and Living things;`).chain([new Element('b').c(` Communication may even be the fundamental source of Order.`)]),
-        new Cell(`This is somewhat supported by it's Antithesis: The opposite of Communication; Disarray, is almost Textbook-Entropy. And no System can Survive Un-managed Entropy... therefore, this is somewhat of an Axiom of `).inlink({ href: '#/cyberneering', text: 'Cyberneering.' }),
+        new Cell(`This is somewhat supported by it's Antithesis: The opposite of Communication; Disarray, is almost Textbook-Entropy. And no System can Survive Un-managed Entropy... therefore, this is somewhat of an Axiom of `).inlink({ href: '#/?env=file&path=cyberneering', text: 'Cyberneering.' }),
     ).write()
 new id()
     .title(`neuroframes`)
@@ -96,7 +96,7 @@ new id().properties({
     title: 'zoom-theory',
     topic: 'cyberoptics',
 }).body(
-    new Cell('In ').inlink({ href: '#/cyberoptics', text: 'Cyberoptics, ' }).c(' Zoom is one of the ').inlink({ href: "#/operations", text: 'Fundamental Operations.' }),
+    new Cell('In ').inlink({ href: '#/?env=file&path=cyberoptics', text: 'Cyberoptics, ' }).c(' Zoom is one of the ').inlink({ href: "#/?env=file&path=operations", text: 'Fundamental Operations.' }),
     new Cell(`When we emphasize something, we zoom in. It's local scale increases, relative in proportion to the viewer.`),
     new Cell(`As a Linguistic device, zooming inwards or outwards, is effectively emphasizing. It is one of the most important Variables when considering the Optical nature of Information Processing. This fundamental metaphoric property, is preciselyl why Zoom is an Integral part of Cyberoptic Analysis.`),
     new Cell(`When we emphasize a partition of Information, we are effectively increasing it's resolution fidelity, in proportion to (aperture?). This is most likely a fundamental property in our Human Ability of understanding. Though there are necessary Epistemic limitations (read more here.)`),
@@ -124,7 +124,7 @@ new id()
     .title('somachronometry')
     .body(
         new Header(2).c(`Reated fields`),
-        new Cell(`Somachronometry is part of a larger Field Study, `).inlink({ href: '#/metronometry', text: 'Othometronometry/Metronometry,' }).c(' The study of proper measurement.'),
+        new Cell(`Somachronometry is part of a larger Field Study, `).inlink({ href: '#/?env=file&path=metronometry', text: 'Othometronometry/Metronometry,' }).c(' The study of proper measurement.'),
         new Header(2).c('How does time affect the Human Being?'),
         new Cell('After a catastrophic Nervous Breakdown (citation-needed), I recognized a terrifying dependency of our Biology: We cannot control Time, an external force. And yet, without Time, there is no control. No order. So then the problem becomes one of Balance. Of the need for order, without the ability to control. If we cannot change the External, at the very most, we may shape or influence it\'s form, but the internal influence... the internal clock. That is the machinery we are focused on in this field: Synchronizing Biological timekeeping, Sanity and External Global Awareness.'),
         new Cell().chain([
@@ -155,8 +155,8 @@ new id().properties({
     version: "0.1.0",
     image: "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/aee4599f-be4c-48f4-9f88-898e2b20e1cc/dh41u0l-d8334248-94c1-4273-82ef-c01e09b541d4.png/v1/fill/w_1194,h_669,q_70,strp/cyborg_eye_pieces_schematic_drawing_by_andrewpinetree_dh41u0l-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzE4IiwicGF0aCI6IlwvZlwvYWVlNDU5OWYtYmU0Yy00OGY0LTlmODgtODk4ZTJiMjBlMWNjXC9kaDQxdTBsLWQ4MzM0MjQ4LTk0YzEtNDI3My04MmVmLWMwMWUwOWI1NDFkNC5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.7W0P7A3YTC8n9yGqOZLZOo-paoyY9pFzyktP78DEc3Q",
 }).body(
-    new Cell('Cyberoptics is a branch of ').inlink({ href: "#/cyberneering", text: 'Cyberneering.' }).c(" Primarily focusing on..."),
-    new Cell('The field begins with it\'s ').inlink({ href: '#/central-thesis', text: "Central Thesis" })
+    new Cell('Cyberoptics is a branch of ').inlink({ href: "#/?env=file&path=cyberneering", text: 'Cyberneering.' }).c(" Primarily focusing on..."),
+    new Cell('The field begins with it\'s ').inlink({ href: '#/?env=file&path=central-thesis', text: "Central Thesis" })
 ).write()
 
 new id().properties({
@@ -190,7 +190,7 @@ new id().properties({
     title: 'conveyance',
     topic: 'cyberoptics'
 }).body(
-    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata `).inlink({href: '#/cyberoptic-relata', text: '[ref]'}),
+    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata `).inlink({href: '#/?env=file&path=cyberoptic-relata', text: '[ref]'}),
     new Cell(`The ability to walk through a complex system, or a complex-dynamic-system, is one half of Conveyance.`),
     new Cell(`Conveyance may contribute to structural incompleteness; that is, a structure may be organized, a system may be functioning, ... but a map does not afford the domain of direction, navigation and orientation.`),
 ).write()
@@ -226,7 +226,7 @@ new id()
     })
     .body(
         new Cell('The reason this is fundamental, is becuase it is precisely what makes Cyberoptics a "Visual" field; we cannot often see deep into the structures of information, yet they have profound implications on the way we navigate complex Systems and Life.'),
-        new Cell('The primary problem in ').inlink({ href: '#/cyberoptics', text: 'Cyberoptics' }).c(' is tracking Relational Changes at Junctions. This is most common when making Decisions'),
+        new Cell('The primary problem in ').inlink({ href: '#/?env=file&path=cyberoptics', text: 'Cyberoptics' }).c(' is tracking Relational Changes at Junctions. This is most common when making Decisions'),
         `The primary problem in Cyberoptics is that Human Vision (Both Physically and Cognitively and even Orientationally) is highly limited to our ability to Focus. When we change one thing, we are Implicitly working with Relata; underlying assumptions.`
     )
     .write()
@@ -242,7 +242,7 @@ new id()
 
         new Header(2).c('1.1 Introduction'),
         new Cell(`The Cyberoptic machine is a hypothetical/abstract model measuring and displaying key areas of Cyberoptics: Human Abstract Reasoning (Working Memory Capabilities, Coherence)`),
-        new Cell(`It is a fundamental Object of modelling and representation for the field of `).inlink({ href: '#/cyberoptics', text: 'Cyberoptics.' }),
+        new Cell(`It is a fundamental Object of modelling and representation for the field of `).inlink({ href: '#/?env=file&path=cyberoptics', text: 'Cyberoptics.' }),
 
         new Header(2).c('1.2 References, History and Inspirations'),
         new Cell(`Inspired by Turing's Insanely Minimal Computer/Machine: The Turing Machine.`),
@@ -292,8 +292,8 @@ new id()
         new Element(`p`).c(`As made observable by Writer's block.`),
         new Element('hr'),
         new Header(2).c('1.0: Understanding Continuity'),
-        new Cell(`To understand Continuity, let's examine a real-life Scenario of a Classical case in `).inlink({ href: '#/continuity-break', text: 'Continuity Break: ' }).c(`Writer's Block.`),
-        new Description(`Read more about Continuity Break `).insert(new Hyperlink({ href: '#/continuity-break', text: "Here." })),
+        new Cell(`To understand Continuity, let's examine a real-life Scenario of a Classical case in `).inlink({ href: '#/?env=file&path=continuity-break', text: 'Continuity Break: ' }).c(`Writer's Block.`),
+        new Description(`Read more about Continuity Break `).insert(new Hyperlink({ href: '#/?env=file&path=continuity-break', text: "Here." })),
         new Element('hr'),
         new Header(2).c('1.1: Examining Writer\'s block'),
         new Cell().chain([
@@ -303,7 +303,7 @@ new id()
         new Cell(`As soon as the writer focuses on the individual words, rather than the Telos; Continuity collapses.  `),
         new Cell(`This implies specific mechanics about how we Human Beings process Complex Information and maintain internal Coherence and Continuity. Two ideas:`),
         new Cell(` 1. Focus depends on scale (Only focusing on one scale of the world at a time) `),
-        new Cell(` 2. Continuity is a Cognitive process, much like a bike requires Gyrocnetric Equillibrum (Sufficient baseline velocity) in order to stay upright and balanced, and avoid collapsing. In Cyberoptic terms, this collapse would essentially be `).inlink({ href: '#/errata', text: 'Eratta.' })
+        new Cell(` 2. Continuity is a Cognitive process, much like a bike requires Gyrocnetric Equillibrum (Sufficient baseline velocity) in order to stay upright and balanced, and avoid collapsing. In Cyberoptic terms, this collapse would essentially be `).inlink({ href: '#/?env=file&path=errata', text: 'Eratta.' })
     ).write();
 
 new id()
@@ -315,7 +315,7 @@ new id()
     })
     .body(
         new Header(2).c('1.0 - Introduction'),
-        new Element('p').c(`Cursor Theory is a branch of `).insert(new Hyperlink({ href: '#/cyberoptics', text: "Cyberoptics" })),
+        new Element('p').c(`Cursor Theory is a branch of `).insert(new Hyperlink({ href: '#/?env=file&path=cyberoptics', text: "Cyberoptics" })),
         new Element('h2').c(`Changelog:`),
         new Element('li').c(`Cursor theory is now a unified object in Cyberoptics, alongside the "axis"`)
     ).write();
@@ -330,7 +330,7 @@ new id()
     }).body(
 
         new Header(2).c('1.0 - Introduction'),
-        new Cell(`Continuity Break is... similar to `).inlink({ href: '#/errata', text: 'Errata' }),
+        new Cell(`Continuity Break is... similar to `).inlink({ href: '#/?env=file&path=errata', text: 'Errata' }),
         new Header(2).c('2.0 - Causes of Continuity Break'),
         new Cell(`In simplest terms, Continuity Break may result fundamentally from an abstract problem of equillibrium between implicit vs explicit relata. The more implicit information (loose parts/fragments) that are not addressed explicitly and linked back to the local Telos, the less signal in path. Continuity Breaks. As with most Cyberoptic concepts, this exists in a Continuum, often only reliably measurable from internal, Conscious...`)
     ).write()

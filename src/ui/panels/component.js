@@ -60,7 +60,7 @@ topics.forEach((x) => {
          * text: fix for linking topic strings as actual object hrefs
          */
         new Element('span').chain([
-            new Element('a').attr({ href: '#/' + x, style: 'display: block' }).c(x)
+            new Element('a').attr({ href: '#/?env=file&path=' + x, style: 'display: block' }).c(x)
 
         ])
     ]).attach(sidebar);
@@ -81,7 +81,7 @@ database.forEach((x, i) => {
         new Element('span').chain([
             new Element('span').c(x.topic ?? "").c(" "),
             // new Element('a').attr({ href: '#/' + (x.topic ? x.topic + "/" + x.title : x.title ) }).c(x.title)
-            new Element('a').attr({ href: '#/' + x.title }).c(x.title)
+            new Element('a').attr({ href: '#/?env=file&path=' + x.title }).c(x.title)
         ])
     ]).attach(sidebar);
 });

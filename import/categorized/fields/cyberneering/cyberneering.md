@@ -1,0 +1,1 @@
+Variable Objectives, organize non-linear systems into linear trajectories, while compressing non-linear variables into checkpoints.

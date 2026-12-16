@@ -7,6 +7,7 @@
 import { database } from "../../../lib/com.editor/database.js";
 import { Element } from "../../../lib/com.webtools3/main.js";
 import { tree } from "../../tree.js";
+import { main as buff } from "../../ui/buffer/main.js";
 
 /**
  * todo: moving to external stage api
@@ -19,7 +20,6 @@ const content_body = tree.stage.content;
  * init: the program begins with two entry points: onload and hashchange
  * hook: the module uses the 'window hashchange' event and 'onload'
  */
-
 function init() {
     window.addEventListener('hashchange', main);
     window.addEventListener('load', main);
@@ -35,16 +35,15 @@ function main(e) {
      * feature: default page
      * logic: if the window has no hash, load default
      * type: statemap
-     * 
      */
     if (window.location.hash == "") {
-        window.location.hash = '#/README.md'
+        window.location.hash = '#/?env=file&path=README.md';
     }
 
     /**
      * hash from window
      */
-    const hash = window.location.hash.slice(2);
+    const hash = window.location.hash.split('path=').slice(1).toString();
 
     /**
      * querying database to find matching entry reference so we can work with it's data programmatically
@@ -52,63 +51,75 @@ function main(e) {
     const match = database.find((i) => i.title === hash);
 
     /**
-     * todo: moving all of this to article/stage apis
+     * todo: moving...
      */
-    if (tree.stage.src.querySelector('div.buffer')) {
-
-    } else {
-        const buffcomponent = new Element('div').css_list('buffer', 'component')
-        tree.stage.insert(buffcomponent);
-        buffcomponent.chain([
-            new Element('div').css_list('buffer', 'indicator')
-        ])
-        buffcomponent.src.addEventListener('animationend', function (e) { buffcomponent.src.remove() }, { once: true })
-
-    };
+    buff()
 
     /**
-     * type: if no match is found, ahndle a custom 404 type page
+     * type: condition
+     * on: empty or null
+     * description: if no match is found, ahndle a custom 404 type page
      */
     if (!match) {
+        /**
+         * prototype: pseudo 404 layout
+         */
         content_body.empt()
         content_body.chain([
-                new Element('div').css_list('flex', 'column', 'center').chain([
-                    new Element('span').c(`No entry in system found for `).insert(new Element('b').c(`"${window.location.hash.slice(2)}"`)),
-                    new Element('span').c('Return to previous location, or try searching for this term.')
-                ])
-            ]);
+            new Element('div').css_list('flex', 'column', 'center').chain([
+                new Element('span').c(`No entry in system found for `).insert(new Element('b').c(`"${window.location.hash.slice(2)}"`)),
+                new Element('span').c('Return to previous location, or try searching for this term.')
+            ])
+        ]);
         tree.stage.header.title.cch(`404`)
         tree.header.title.img.attr({ src: "https://placehold.co/1x1/lightgray/lightgray" })
         tree.stage.header.thumbnail.attr({ src: "https://placehold.co/1x1/lightgray/lightgray?text=v" })
         tree.stage.header.background.attr({ src: "https://placehold.co/1x1/lightgray/lightgray" })
-    } else {
-        /**
-         * otherwise: it
-         */
-        content_body.empt()
-        content_body.cch(match.content)
-        tree.stage.header.title.cch(match.title ?? "No title")
-        tree.header.title.label.cch(match.title ?? "No title")
-        tree.header.title.img.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray" })
-        tree.stage.header.thumbnail.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray+text=v" })
-        tree.stage.header.background.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray" })
-        tree.stage.header.properties.empt()
 
+        /**
+         * otherwise: load the actual file/entity in the object database, with the corresponding 'match' data-wise reference 
+         */
+    } else {
+
+        /**
+         * but first, process the url schema to determine the proper route/env handler.
+         * type: the url hash is two-way: the url has to be schematized and the url also loads 
+         * source: the hash-url api handles the url schematizing (see C5210)
+         */
+        if (window.location.hash.includes('?env=file')) {
+
+            /**
+             * this is a rudimentary example of auto-generating layouts, e.g., Templates.
+             * eventually, more templates will be generated via these URL param conditions
+             */
+            content_body.empt()
+            content_body.cch(match.content)
+            tree.stage.header.title.cch(match.title ?? "No title")
+            tree.header.title.label.cch(match.title ?? "No title")
+            tree.header.title.img.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray" })
+            tree.stage.header.thumbnail.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray+text=v" })
+            tree.stage.header.background.attr({ src: match.image ?? "https://placehold.co/1x1/lightgray/lightgray" })
+            tree.stage.header.properties.empt()
+
+            /**
+             * targets: ui/stage properties
+             * stage: looping through each datakey (excluding 'content')
+             */
+            Object.entries(match).filter(([k]) => k !== 'content')
+                .forEach(([a, b]) => {
+                    tree.stage.header.properties.chain([
+                        new Element('div').css_list('property', 'row').chain([
+                            new Element('span').css_list('property', 'key').c(a),
+                            new Element('span').css_list('property', 'value').c(b)
+                        ])
+                    ])
+                })
+        } else {
+            console.error('E055: URL appears to be malformed: Missing basic schema (see console for additional info.)')
+        }
     }
 
 
-    /**
-     * stage: looping through each datakey (excluding content)
-     */
-    Object.entries(match).filter(([k]) => k !== 'content')
-        .forEach(([a, b]) => {
-            tree.stage.header.properties.chain([
-                new Element('div').css_list('property', 'row').chain([
-                    new Element('span').css_list('property', 'key').c(a),
-                    new Element('span').css_list('property', 'value').c(b)
-                ])
-            ])
-        })
 
 }
 init();

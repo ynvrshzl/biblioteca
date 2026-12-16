@@ -4,17 +4,10 @@ import { tree } from "../../tree.js";
 /**
  * pass: ui-assignment + instantiation
  */
-tree.stage.content
-    = new Element('section').cssq('width-[readable] content body');
-
-tree.stage.header
-    = new Element('header').cssq('sub-ui-component-section flex column')
-
-tree.stage.header.title
-    = new Element('h1').cssq('title')
-
+tree.stage.content = new Element('section').cssq('width-[readable] content body');
+tree.stage.header = new Element('header').cssq('sub-ui-component-section flex column')
+tree.stage.header.title = new Element('h1').cssq('title')
 tree.stage.breadcrumbs = new Element('section').cssq("breadcrumbs component  flex row").c('path › to › article')
-
 tree.stage.footer = new Element('footer').css_list(`sub-ui-component-section`).c(`(C) Citations, References, Etc.`);
 
 
@@ -40,7 +33,6 @@ tree.stage.chain([
         tree.stage.header.background,
         tree.stage.header.title,
         tree.stage.header.properties,
-        
     ]),
     tree.stage.content,
     tree.stage.footer

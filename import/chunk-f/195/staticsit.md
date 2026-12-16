@@ -1,0 +1,1 @@
+Why are statistics often misleading? they neglect the phenomenological reality of anectodal evidence. statistics is a mathematical computation of parameters, often, those parameters can be tuned to support or disprove a margin of people.

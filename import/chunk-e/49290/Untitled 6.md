@@ -1,0 +1,3 @@
+Stability is perhaps, the invariant defining property of Structure. It is the basis of how we know what is real, how we know, how we understand, <b>and our very Sanity.</b>
+
+This does not imply that the world is made of Stability as an Elementary Essence; nor does it necessarily negate or contradict the Distinction between Dynamics or Static (since this is a Dimensional difference which involves Time).

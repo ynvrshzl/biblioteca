@@ -1,0 +1,1 @@
+dawn-zen's life is a study of "How may one answer to the internal Discordance?"
