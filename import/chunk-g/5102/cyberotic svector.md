@@ -1,0 +1,2 @@
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vector_from_A_to_B.svg/960px-Vector_from_A_to_B.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail)
+ Cyberoptic vectors (pointers in cursor-space, evidence that human-sensory-processing is not a linear turing-like-machine).

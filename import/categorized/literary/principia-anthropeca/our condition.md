@@ -1,0 +1,1 @@
+Life is brutal, but so are you. Perhaps the art isn't in learning how to survive, but learning to guide the flow and flux and ebb-and-flow. One cannot change water's nature, but can, it's direction. Without the immune system, we would actually just die becuase so much of the external world (pathogens, bacterium) 

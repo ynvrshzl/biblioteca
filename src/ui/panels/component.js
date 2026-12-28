@@ -28,7 +28,6 @@ database.forEach((i) => {
      * if the current 'i' information object iterant contains a topic, then add it to the database registry
     */
     if (i.topic) {
-        console.log(i.topic)
         topics.add(i.topic);
     }
 });
@@ -36,7 +35,7 @@ database.forEach((i) => {
  * note: if we ever need to directly access real topics (that are type 'topic') then we can use this code instead.
  * const t_matches = database.filter((o) => o.type === 'topic');
  */
-    
+
 
 
 

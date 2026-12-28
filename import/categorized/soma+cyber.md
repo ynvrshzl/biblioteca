@@ -1,0 +1,1 @@
+Radical proposition: What if Attention infers Physiological Environment? (Cyberoptics + Somabiota)

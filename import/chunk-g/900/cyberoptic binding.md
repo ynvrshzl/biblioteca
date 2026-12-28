@@ -1,0 +1,3 @@
+[1] A 'binding' is one of the Fundamental transformations in Cyberoptics. [2] It may be described as "An implicit bond, link, or fusion (depending on strength) between Processor, Processed, and Process." [3] This aligns with the Dualistic definitions of Cyberoptic processes as being both; Immarterial (Human, Process) and Material (Substrata). [4] Bindings are implicit by structure, and yet, form the fibrous-like-foundations for higher order Human Capabilities and Interactions with World, Self and Systems. [5]
+
+[F] Synthesis. [2] Cyberoptic Bindings are Synthesized via 

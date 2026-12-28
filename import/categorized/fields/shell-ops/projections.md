@@ -1,0 +1,1 @@
+"The function of a representation, cannot be de-coupled (isolated) from Human understanding, and understanding cannot be isolated from it's associated problem/inquiry."

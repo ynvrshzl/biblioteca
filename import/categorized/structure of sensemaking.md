@@ -1,0 +1,1 @@
+Logic and Sense-making + Relata Sense-making + Experiential/Socio-logic ... I think these may be the fundamental qualities or Psycho-socio-structures for Human Saneness

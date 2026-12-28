@@ -1,6 +1,13 @@
 import { Highlight } from "../../lib/com.webtools3/main.js";
 import { Page as id, Cell, Element, Image, Header, Hyperlink, Description } from "../lib.js";
 
+new id().properties({
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Black_hole%27s_accretion_disk.jpg/960px-Black_hole%27s_accretion_disk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
+    title: 'event-horizon',
+}).body(
+    new Cell('An Event Horizon is...'),
+    new Element('img').attr({ src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Black_hole%27s_accretion_disk.jpg/960px-Black_hole%27s_accretion_disk.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail' })
+).write()
 
 new id().properties({
     title: "hazl-lzah",
@@ -9,6 +16,7 @@ new id().properties({
 }).body(
     new Cell('Hazl Lzah is the Founder of the "Biblioteca Universalis Cosmos" project.')
 ).write()
+
 new id()
     .title('README.md')
     .properties({
@@ -92,6 +100,12 @@ new id()
         new Cell(`"Psyframes", "Neuroframes" or "Mindframes" are both: Systems of Value (Our sense of Tethering Belief, Faith, Axioms, Truth, Reality) and War machines using the Mind as various Arrangements of War; Training Camp, Arena, Tournaments and real Battlefields (Psychefields)`)
     ).write();
 
+new id().properties({
+    title: 'operations',
+    topic: 'cyberoptics',
+}).body(
+    new Cell('Operations in Cyberoptics extends the fundamental model of the "Stack" to illustrate common scenarios with Information Processing at Sensory and Cognitive Level.')
+).write()
 new id().properties({
     title: 'zoom-theory',
     topic: 'cyberoptics',
@@ -190,7 +204,7 @@ new id().properties({
     title: 'conveyance',
     topic: 'cyberoptics'
 }).body(
-    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata `).inlink({href: '#/?env=file&path=cyberoptic-relata', text: '[ref]'}),
+    new Cell(`conveyance is the missing bridge between the 3 Cyberoptic relata `).inlink({ href: '#/?env=file&path=cyberoptic-relata', text: '[ref]' }),
     new Cell(`The ability to walk through a complex system, or a complex-dynamic-system, is one half of Conveyance.`),
     new Cell(`Conveyance may contribute to structural incompleteness; that is, a structure may be organized, a system may be functioning, ... but a map does not afford the domain of direction, navigation and orientation.`),
 ).write()

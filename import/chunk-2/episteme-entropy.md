@@ -1,0 +1,6 @@
+
+[2] Sketches on the Locations of Entropy $(u)$ in Phenomena $(p)$
+
+[1] A known state-transition<sup>[A]</sup> can be conceptualized as two-or-more discrete, distinct points within a given context-boundary, e.g., $a \rightarrow b$. [2] The state-transition is the space between (interpolata) $a$ and $b$, which is $\rightarrow$. [3] However, the interpolata is often unmeasurable or non-computable as dealing with real-world phenomena, abstractions cannot often satisfice the complexity of source models. [3] This is precisely where one form of Entropy (U) exists; between the changes $\rightarrow$ of form. [4] However, there are other forms of $U$ even in this tiny transformer (state-machine). [5] The internal information of members, e.g., $a$, may be unknown, partial, or irrelevant. [6] The surrounding context may also be unknown, partial or irrelevant. 
+
+[2] A stable definition is: "Entropy exists between transitions, within distinct points, and the incompleteness of all models, co-depending on surrounding context." [1] Incompleteness of all models... What does this imply?

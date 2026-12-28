@@ -1,0 +1,1 @@
+A 'cybit' is classified as a single information sensory processing unit in Cyberoptics.

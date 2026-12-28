@@ -1,0 +1,3 @@
+[1] Parts emerge roles based on function. [2] This is precisely how we 'associate' Cyberoptic bindings and Orient, Navigate, Direct and Traverse the System as we Construct and Morph it's Structure. [3] However, how do these parts emerge roles? [4] Is this the fundamental method of navigation? [5] If so, can we operationalize this into a Core Construction Method (CCM)?
+
+[6] The fundamental question is: "Do System-and-Structure maps Emerge via Role (bottom-up), or can they be designed as Schematics (top-down)?"

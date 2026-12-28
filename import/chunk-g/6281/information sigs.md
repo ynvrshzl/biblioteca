@@ -1,0 +1,1 @@
+Information will always carry a loss of the whole, signal will always be a sum out of the noise.

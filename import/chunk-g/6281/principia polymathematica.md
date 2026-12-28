@@ -1,0 +1,1 @@
+Why do brilliant people often go insane or suffer with mental illness?

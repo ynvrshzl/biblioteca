@@ -1,0 +1,1 @@
+"I forgot how normal people live life... Most people aren't terrified out of their skull that we're all going to die... and there is not enough time in a human life to solve any of this mess... (fuck)... I am learning somehow... miraculously... to live..."

@@ -1,0 +1,1 @@
+Does logic pre-ceed computation, or is computation and Logic a Cybernetic incompletion?

@@ -1,0 +1,3 @@
+Cyberneering principles
+1. You cannot engineer the perfect path, the linear Cyberoptics, is a synthesized, procedural result of prior objective (which appears to be one of the smallest kinds of information objects or directives, that does not burden (over-analysis))
+2. Aslong as one is constructing one-part-at-a-time, the gaps between conception and production are sustainable (Cyberoptically). As soon as one begins jumping parts without clear reason...

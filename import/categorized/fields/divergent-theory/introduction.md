@@ -1,0 +1,3 @@
+From personal Phenomenology, this is how I woould describe Living with Neurodivergence... "It feels like my nervous system is on fire, my heart is a metalcore drummer, and my brain is in a constant maelstrom, where I'm desperate for synchrony. Almost as if desperate to play the piano, but the fingers don't correspond to the music I hear. A rage, so unexplainably recalcitrant... a desperation to just be normal... to just do things right."
+
+In-fact, that is what led to the development of Archetypes and Biotypes, which is adjacent to our fieldwork with Somabiotics

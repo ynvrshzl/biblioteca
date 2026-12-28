@@ -1,0 +1,1 @@
+The head admiral: "Let me advise you one thing, if you take anything from your sorry lives... may God be with you... I have seen a darkness that cannot be erased...where no semblance of light can fathom the petrifying trauma of oblivion... if one is to confront such a matter of existence, let it be through the divinity of strategem."
